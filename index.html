@@ -1,23 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="jp">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>モーダルのデモ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <button class="c-button js-modal-open-btn" data-id="modal1">モーダル1を開く</button>
+  <button class="c-button js-modal-open-btn" data-id="modal2">モーダル2を開く</button>
+
+  <!-- モーダル1 -->
+  <dialog id="modal1" class="c-modal js-modal">
+    <form method="dialog" class="c-modal__form js-modal-form">
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <button class="c-modal__close">閉じる</button>
+    </form>
+  </dialog>
+
+  <!-- モーダル2 -->
+  <dialog id="modal2" class="c-modal js-modal">
+    <form method="dialog" class="c-modal__form js-modal-form">
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <p>モーダルのコンテンツが入ります</p>
+      <button class="c-modal__close">閉じる</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script>
+    const { initClickModalOpenButton } = useModal();
+    document.addEventListener("DOMContentLoaded", () => {
+      initClickModalOpenButton();
+    });
+  </script>
+</body>
 </html>
